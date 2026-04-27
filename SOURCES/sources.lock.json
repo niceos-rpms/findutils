@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "findutils-4.10.0.tar.xz",
+      "gost12": "83efa817f7efb3306fc5d0bc4626956fb567a5a00190f02a3d05dc692753ee8b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "findutils-4.10.0.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/findutils/findutils-4.10.0.tar.xz",
+      "sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5",
+      "size": 2240712,
+      "token": "https://ftp.gnu.org/gnu/findutils/findutils-4.10.0.tar.xz",
+      "wanted": "findutils-4.10.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "findutils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.10.0-1",
+    "name": "findutils",
+    "release": "1",
+    "version": "4.10.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "findutils.spec",
+    "gost12": "d18a93aa6b277247f2a24f4638765e419c1f68b1bb1ef44f5f839431ab451914",
+    "preprocessed_sha256": "b8d5daec4f127655cddc4fe72c076a78739b99c0adc1f29a89bfc22863c43312",
+    "sha256": "5c8a82f12547d87149e2aa4b3aa57d837c4e43363a0bbb92f3be8fb078222d50"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "findutils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.10.0-1",
+        "old": "4.10.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "findutils",
+        "old": "findutils"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.10.0",
+        "old": "4.10.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "findutils-4.10.0.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5c8a82f12547d87149e2aa4b3aa57d837c4e43363a0bbb92f3be8fb078222d50",
+      "exists_in_core": true,
+      "new_sha256": "5c8a82f12547d87149e2aa4b3aa57d837c4e43363a0bbb92f3be8fb078222d50",
+      "old_lock_sha256": "5c8a82f12547d87149e2aa4b3aa57d837c4e43363a0bbb92f3be8fb078222d50"
+    },
+    "spec_file": "findutils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "findutils",
+  "run_id": "20260427T175349Z"
+}
